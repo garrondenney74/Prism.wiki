@@ -2,17 +2,35 @@
 
 ## Game Overview
 
+
+
+
 ###High Concept
+
+
+
 
 ##Game Features
 
+
+
+
 ###Unique Selling Points
+
+
+
 
 ###Objectives
 
+
+
 ##Premise
 
+
+
 ###Setting 
+
+
 
 ###Player Role
 
