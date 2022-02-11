@@ -2,40 +2,19 @@
 
 ## Game Overview
 
+### High Concept
 
+## Game Features
 
+### Unique Selling Points
 
-###High Concept
+### Objectives
 
+## Premise
 
+### Setting 
 
-
-##Game Features
-
-
-
-
-###Unique Selling Points
-
-
-
-
-###Objectives
-
-
-
-##Premise
-
-
-
-###Setting 
-
-
-
-###Player Role
-
-
-
+### Player Role
 
 ## Game Overview
 
