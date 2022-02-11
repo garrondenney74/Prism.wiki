@@ -7,11 +7,11 @@
 
 ## Game Overview
 
--**Title:** Prism
--**Platform:** PC
--**Genre:** Adventure/Puzzle
--**Rating:** (E) ESRB
--**Target:** Casual players of all ages
+>-**Title:** Prism
+>-**Platform:** PC
+>-**Genre:** Adventure/Puzzle
+>-**Rating:** (E) ESRB
+>-**Target:** Casual players of all ages
 
 ### High Concept
 
