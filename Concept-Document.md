@@ -18,6 +18,11 @@
 
 ---
 
+
+
+
+![](https://static.sciencelearn.org.nz/images/images/000/000/035/full/Prism20150805-30600-1156ryh.jpg?1522292003)
+
 ## Game Overview
 
 >- **Title:** Prism
