@@ -16,9 +16,7 @@
 
 ### Player Role
 
-
-
-
+---
 
 ## Game Overview
 
